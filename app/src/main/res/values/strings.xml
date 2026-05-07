@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RouteMate</string>
+    <string name="please_enable_location">Please Enable Location</string>
+    <string name="title_activity_maps">MapsActivity</string>
+</resources>

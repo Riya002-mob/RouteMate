@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BookRide" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ThemeColor</item>
+        <item name="colorPrimaryVariant">@color/ThemeColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Status bar for light theme -->
+        <item name="android:statusBarColor">@color/ThemeColor</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/ButtonColor</item>
+    </style>
+    <style name="Theme.BookRide" parent="Base.Theme.BookRide" />
+</resources>
